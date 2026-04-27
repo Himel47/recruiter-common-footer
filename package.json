@@ -1,0 +1,50 @@
+{
+  "name": "recruiter-common-footer",
+  "version": "1.0.0",
+  "description": "Reusable Angular footer component for recruiter applications",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "angular",
+    "footer",
+    "recruiter",
+    "component",
+    "ui",
+    "reusable"
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "url": "https://github.com/yourusername"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/recruiter-common-footer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/recruiter-common-footer/issues"
+  },
+  "peerDependencies": {
+    "@angular/common": "^19.0.0 || ^18.0.0 || ^17.0.0",
+    "@angular/core": "^19.0.0 || ^18.0.0 || ^17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@angular/common": {
+      "optional": false
+    },
+    "@angular/core": {
+      "optional": false
+    }
+  },
+  "devDependencies": {
+    "@angular/cli": "^19.2.24",
+    "@angular/common": "^19.2.21",
+    "@angular/compiler-cli": "^19.2.21",
+    "@angular/core": "^19.2.21",
+    "typescript": "^5.8.3",
+    "tailwindcss": "^4.2.4"
+  }
+}
